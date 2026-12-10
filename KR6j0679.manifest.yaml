@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0679/v1
 canonical_location: https://kanripo.org/bkk/KR6j0679/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 楞嚴經箋
   identifiers:
@@ -18,191 +18,346 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
 assets:
   parts:
-  - {seq: 0, filename: KR6j0679_000.yaml, hash: 'sha256:c35ad34c38aa28d9ee95362d67eaa92ba334fd684d6176da887fd8993c2f9691'}
-  - {seq: 2, filename: KR6j0679_002.yaml, hash: 'sha256:205cb9065ae80c05c2b2583e5efa4eb0ddf90ef0b467c26454c598a915ae3dec'}
-  - {seq: 3, filename: KR6j0679_003.yaml, hash: 'sha256:42271961bba0e15a8792cba5f98bd8ed3538666ebfdec090f9908009cd6ba813'}
-  - {seq: 4, filename: KR6j0679_004.yaml, hash: 'sha256:808e07ba9df4e79ad96c3480b736b0d2e100b138ffa8ca9d40ac5b3232846f3e'}
-  - {seq: 5, filename: KR6j0679_005.yaml, hash: 'sha256:16ac8f07088c658de36e271b18b1e5a4e09a8fa93b9c500209e78a0d59659825'}
-  - {seq: 6, filename: KR6j0679_006.yaml, hash: 'sha256:33c41f5854d16ce2b5dbbc7f6262453f9011f1c49c09eb00e8d0a47bb6aeab21'}
-  - {seq: 7, filename: KR6j0679_007.yaml, hash: 'sha256:d9c6748b5e8bd2188b2638e76f64f61ceae6673f4dce4661df7f3af4696e8b1a'}
-  - {seq: 8, filename: KR6j0679_008.yaml, hash: 'sha256:cc709f7991ee2ff2c2a9fa6725226f71dfcc8c0fe2d9d857b6bbcfa5a23e161b'}
-  - {seq: 9, filename: KR6j0679_009.yaml, hash: 'sha256:e25420797726e070e907859a3b5d35bb387ea4f0bcae15a0b168fe790c5cc76b'}
-  - {seq: 10, filename: KR6j0679_010.yaml, hash: 'sha256:41246caa946a0c5acb1931570dccd8e1355d090184b9b608910065e0c356cc01'}
-  - {seq: 11, filename: KR6j0679_011.yaml, hash: 'sha256:ddddb04c836df3fe6053fbe110d54229b464310a30a28d96a1d664dcd105f9cb'}
-  - {seq: 12, filename: KR6j0679_012.yaml, hash: 'sha256:2d12f2981315fb3045890e357658872d65e6c8aae9f9bf8dcf218643253d632d'}
-  - {seq: 13, filename: KR6j0679_013.yaml, hash: 'sha256:56d914cb9b217329e098b125101a3e3dbf46a95e688902b0434044a16e6927ad'}
-  - {seq: 14, filename: KR6j0679_014.yaml, hash: 'sha256:d4aad22909ae6a037a2f8ce6f1f8d19782b8060ad5ede6d1a4e0069eabcc654d'}
-  - {seq: 15, filename: KR6j0679_015.yaml, hash: 'sha256:db423518f80a6bac897c00a0a7267697ce637eb13e8b8a94f6998034faa85979'}
-  - {seq: 16, filename: KR6j0679_016.yaml, hash: 'sha256:21966a91ddf547a11e833f3a6eeb8b19f3d7fcfdea214ef251232c0f7c548efa'}
-  - {seq: 17, filename: KR6j0679_017.yaml, hash: 'sha256:ce5dcc8a08f9e1619477f32bb1ce5759da9f5c809b9eb6846090f9d83c342cc0'}
-  - {seq: 18, filename: KR6j0679_018.yaml, hash: 'sha256:bb16d1d6dd31c33ea55f4f4b77ff19f869fe99c6fffc711515e9b6b4aba86afd'}
-  - {seq: 19, filename: KR6j0679_019.yaml, hash: 'sha256:88466bed0e9fff7d6695679e0e900fcdc004893d1ca4d7abe806a92ebce3ee88'}
-  - {seq: 20, filename: KR6j0679_020.yaml, hash: 'sha256:a1f898f3ed183f55057ab1d2af8f77dc6395ac9200d8feca889c494fb9d6d126'}
-  - {seq: 21, filename: KR6j0679_021.yaml, hash: 'sha256:dda3c0fc49afa5f77cbb74be6c5d651428a885cc663a03f6d2b8d34e53c9eb46'}
+  - {seq: 0, filename: KR6j0679_000.yaml, hash: 'sha256:8f267f05b2dee249b82f954aadd480238e846e740b743446a229d21744dd3655'}
+  - {seq: 2, filename: KR6j0679_002.yaml, hash: 'sha256:be02eb6db985ba1ab41f94d8ad3fdb1c9615b35f11ecf024b145e8e317c41b27'}
+  - {seq: 3, filename: KR6j0679_003.yaml, hash: 'sha256:fecf052ebc44adfe6f3b22b089e0ebb85f2710cd9a1614c9f360da60c6412c6c'}
+  - {seq: 4, filename: KR6j0679_004.yaml, hash: 'sha256:a234687bc1429d8bb6ca694412b7877a9d4d8a554c0a13fa15986d19dfa5557e'}
+  - {seq: 5, filename: KR6j0679_005.yaml, hash: 'sha256:24e3bf6710ed8583f80ed68aba885c5355c47509dbe509e2e7582ab08503aadc'}
+  - {seq: 6, filename: KR6j0679_006.yaml, hash: 'sha256:6da8db00b25f882595181de6d7e9522c2124a3425751a7338be0f521ed3daccc'}
+  - {seq: 7, filename: KR6j0679_007.yaml, hash: 'sha256:901ed7bfa23a35dc902712dff0908acff3a10aa4071022b2f26cccc5d1dd8854'}
+  - {seq: 8, filename: KR6j0679_008.yaml, hash: 'sha256:068fa0b9caeda3e8e372120d9bb3ad3c8ff629d1efbe15d5f48008fea5263fe1'}
+  - {seq: 9, filename: KR6j0679_009.yaml, hash: 'sha256:797e777b584094ec4b33da545debed040177030adc2d436c8027bdb277517576'}
+  - {seq: 10, filename: KR6j0679_010.yaml, hash: 'sha256:0597c5b919d1dddc35b1cacd61b59ec5a48750b2705062b1be856512e33440fc'}
+  - {seq: 11, filename: KR6j0679_011.yaml, hash: 'sha256:302f691401b4b980ccb4aca7c8ecfbc222cac93410153989f5ed3af985bff285'}
+  - {seq: 12, filename: KR6j0679_012.yaml, hash: 'sha256:1386427ee6dbf75d8e027a514202ddbb0157cb989567e8a506c1f1c23f24c31f'}
+  - {seq: 13, filename: KR6j0679_013.yaml, hash: 'sha256:2c84b11ae10d501422e554b6cb75d3ab8bf7a4f9b9b7cecc7edc426d240205bf'}
+  - {seq: 14, filename: KR6j0679_014.yaml, hash: 'sha256:f8d887fe4b972fc0ec66c967737eb4170093bb533db35d272d1daa35a9fc3298'}
+  - {seq: 15, filename: KR6j0679_015.yaml, hash: 'sha256:fa19f7b8a37689f9f4293258089e2e507b00783262d110d7dfc77bb63a129ed3'}
+  - {seq: 16, filename: KR6j0679_016.yaml, hash: 'sha256:9b212283f5e6de65577bf282442ef3e5ddbba78c564436da6f653966967344d4'}
+  - {seq: 17, filename: KR6j0679_017.yaml, hash: 'sha256:b2faa38fa74197699fa310bc24fbe0131059c5b2c7444eccc3456141d170baaf'}
+  - {seq: 18, filename: KR6j0679_018.yaml, hash: 'sha256:453e8f21fee1a931a41e7e5e5d6a483f83b6b4776f56ef64df30f303a5a59393'}
+  - {seq: 19, filename: KR6j0679_019.yaml, hash: 'sha256:027e5d76b9b1046077aa087c861d43d22a819c076bcedc0256c0864bbe996307'}
+  - {seq: 20, filename: KR6j0679_020.yaml, hash: 'sha256:3433f8505d11ed651c9f86d44c26765bb4a376cee59b0024eecb0ed1772c86cd'}
+  - {seq: 21, filename: KR6j0679_021.yaml, hash: 'sha256:38fdddf73df5e29ad371a3170bd2e1ebfb52cd193302bc9eef8c89eb35420d12'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0679_000.markers.yaml, hash: 'sha256:9df5cb9f1b95bf74020aee4131384c8c35129d96b4f18e8d1de91f8663b37008'}
-  - {seq: 2, role: markers, filename: assets/KR6j0679_002.markers.yaml, hash: 'sha256:a2ca0d46474dba4c982438e213255d4738600724280ca96b6eebe4d6c5eace2f'}
-  - {seq: 3, role: markers, filename: assets/KR6j0679_003.markers.yaml, hash: 'sha256:4894d50cc7873a9b443490c21813692bc25decf561e0f877346fa6119b292a4c'}
-  - {seq: 4, role: markers, filename: assets/KR6j0679_004.markers.yaml, hash: 'sha256:368095779d6db931c914a0b7cbe8c70a42ae6552cce7b1aa77137f5fa29a755b'}
-  - {seq: 5, role: markers, filename: assets/KR6j0679_005.markers.yaml, hash: 'sha256:bce4e4bf4f9d3d3cc95e9519ea591a7ac5952a4a971d3305678dcd99b11abd68'}
-  - {seq: 6, role: markers, filename: assets/KR6j0679_006.markers.yaml, hash: 'sha256:34117d36eb655b69cde01aa455dec7ba5c475a6ac97b5de2bd55102bd72d809b'}
-  - {seq: 7, role: markers, filename: assets/KR6j0679_007.markers.yaml, hash: 'sha256:3235a47631e4722f76d456d53707fc7d1797232e28888a5f41ca7fae22430903'}
-  - {seq: 8, role: markers, filename: assets/KR6j0679_008.markers.yaml, hash: 'sha256:aec01d78e1b27266dbbc0e09b85e0b0746786d7beb4c3ec74eff9f10518225fe'}
-  - {seq: 9, role: markers, filename: assets/KR6j0679_009.markers.yaml, hash: 'sha256:29d421193a106e062914bd490a72f84b4465507921c1c2c434c9ab65d51cbe1f'}
-  - {seq: 10, role: markers, filename: assets/KR6j0679_010.markers.yaml, hash: 'sha256:bae741c62ce34385fb91bf0694421e1af2eb68948be58904420eea7a0156d25f'}
-  - {seq: 11, role: markers, filename: assets/KR6j0679_011.markers.yaml, hash: 'sha256:e70ac03f24341bbaae2e30143e3457e01658d4a75bce801fe3cefc6ac981c0bc'}
-  - {seq: 12, role: markers, filename: assets/KR6j0679_012.markers.yaml, hash: 'sha256:c2472538429a7d9897702edb334b9aad23a9aaa717c9b91087094046e2b373e6'}
-  - {seq: 13, role: markers, filename: assets/KR6j0679_013.markers.yaml, hash: 'sha256:8d23fc3048f6604f522407af08f6ca14ea5b8b52a8895cbac555f9478b4ce806'}
-  - {seq: 14, role: markers, filename: assets/KR6j0679_014.markers.yaml, hash: 'sha256:572bb71a34e5f80824db44cdab68ebccff857b24b9209978ea87e32f1f9e51b0'}
-  - {seq: 15, role: markers, filename: assets/KR6j0679_015.markers.yaml, hash: 'sha256:2f88645d3f7b6cba18af670a52fb5a134a9b53aff1f6c4ce2b4e3e0b99a31715'}
-  - {seq: 16, role: markers, filename: assets/KR6j0679_016.markers.yaml, hash: 'sha256:603d8280e8429e37a9fa9c8c3c4160ef93d6c1581558577671b8473c96fe3bc1'}
-  - {seq: 17, role: markers, filename: assets/KR6j0679_017.markers.yaml, hash: 'sha256:2b2c44f0bbf36f0441f916707b73069f69e32b068fbc6de2a4594d5c8a3f4928'}
-  - {seq: 18, role: markers, filename: assets/KR6j0679_018.markers.yaml, hash: 'sha256:7a99633198be3baa6a81a4f013eee531c2c76fce881a2f9fd0572250a40e09cb'}
-  - {seq: 19, role: markers, filename: assets/KR6j0679_019.markers.yaml, hash: 'sha256:8e943a5291ca908479790bdb9d909c91b17e32623c0ba190ea019723e09ddedd'}
-  - {seq: 20, role: markers, filename: assets/KR6j0679_020.markers.yaml, hash: 'sha256:c9eb6562c1bcc9110709d8fe430740d6559007cf4183fa115ec564df5c590e47'}
-  - {seq: 21, role: markers, filename: assets/KR6j0679_021.markers.yaml, hash: 'sha256:d5d73420c7577c20d2866e6a964ccdad181550356bf47fd3e7d8bced738c5a5d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0679_000.markers.yaml, hash: 'sha256:3a59bbe180e634c592b9c1ee072906ff9fc1ee249ccfb3954a1c612985406f95'}
+  - {seq: 2, role: markers, filename: assets/KR6j0679_002.markers.yaml, hash: 'sha256:401fc7b96bc42151c215d98258e59f19447f58b36356fe4559343101eec8cda2'}
+  - {seq: 3, role: markers, filename: assets/KR6j0679_003.markers.yaml, hash: 'sha256:a26f421690a35e463cdaf90c9f75df8aeb0462b3faba318de23a07b54fbf4922'}
+  - {seq: 4, role: markers, filename: assets/KR6j0679_004.markers.yaml, hash: 'sha256:44a9e73dd5f87d9803f310346e286c5f347c44cad62b220734bdd96f2a1f0bce'}
+  - {seq: 5, role: markers, filename: assets/KR6j0679_005.markers.yaml, hash: 'sha256:4c2e519de5239abb07feeca0e6214cd1156542bb713584428c96bdf0337d75cd'}
+  - {seq: 6, role: markers, filename: assets/KR6j0679_006.markers.yaml, hash: 'sha256:288eebcb23f3fc5998db0dd0b85b2b414b0171059628272c4e070a72ea4eae4a'}
+  - {seq: 7, role: markers, filename: assets/KR6j0679_007.markers.yaml, hash: 'sha256:37c971249eb2c5470fff674b7ed9c5b6359d7c77fcd4e87706e30c1219ac71e2'}
+  - {seq: 8, role: markers, filename: assets/KR6j0679_008.markers.yaml, hash: 'sha256:842c91beed0e2ca80c46498bff23059c154eebbfcc006db0078f36027c1954d3'}
+  - {seq: 9, role: markers, filename: assets/KR6j0679_009.markers.yaml, hash: 'sha256:53e2c614d7732d71bb7e3cf13c47af7d8b8537bbd099d8ccc32663659583c8f2'}
+  - {seq: 10, role: markers, filename: assets/KR6j0679_010.markers.yaml, hash: 'sha256:e8f6937590277578962faef29a2a6f205419dc1736d1ec97eb02be93cd518f40'}
+  - {seq: 11, role: markers, filename: assets/KR6j0679_011.markers.yaml, hash: 'sha256:44b966c48a5d69a8794928042d0732a610ac62db1d211eaaacbb78324c673562'}
+  - {seq: 12, role: markers, filename: assets/KR6j0679_012.markers.yaml, hash: 'sha256:896c7a7dace9257f9d86bfc42e808e343d643c3855af3f6492818593499195b8'}
+  - {seq: 13, role: markers, filename: assets/KR6j0679_013.markers.yaml, hash: 'sha256:fe43e8dac3d94de07b5c6f2088cc9ee70a75f8d3a16cad9ded4c1911411339a7'}
+  - {seq: 14, role: markers, filename: assets/KR6j0679_014.markers.yaml, hash: 'sha256:1c854f3833284f813e5d8a67072b92886e50de7bfdfc0332d6251f21edb60acc'}
+  - {seq: 15, role: markers, filename: assets/KR6j0679_015.markers.yaml, hash: 'sha256:0885003e7c12d72060af3db3fba6a464afb82e90ef0ba6737c404f29a9b2e7b1'}
+  - {seq: 16, role: markers, filename: assets/KR6j0679_016.markers.yaml, hash: 'sha256:865095a6057d3bf923a151a35064faf4dcb8cce92418a8d2279d8f0d3ee7640a'}
+  - {seq: 17, role: markers, filename: assets/KR6j0679_017.markers.yaml, hash: 'sha256:bc998d4a2de15d06a7a1f6856c0e5914e6b2bfb94000d815b4cd519201fa1c0f'}
+  - {seq: 18, role: markers, filename: assets/KR6j0679_018.markers.yaml, hash: 'sha256:b5836c8c8ee40641317718f7238e336deca05b982170452e3f8a3423014d49a6'}
+  - {seq: 19, role: markers, filename: assets/KR6j0679_019.markers.yaml, hash: 'sha256:60b958866f2a85b02c60904ac7ea5d08befda9bd319bede376919fc0d0552f29'}
+  - {seq: 20, role: markers, filename: assets/KR6j0679_020.markers.yaml, hash: 'sha256:1327bb49bd64d0b472f477a142cd8f5c4912e1d2c1304d1d780e7a347190a77b'}
+  - {seq: 21, role: markers, filename: assets/KR6j0679_021.markers.yaml, hash: 'sha256:c56bf8993f8a54cb112a07e21b5429447cc0a529e7a3762cae598ddd620f534d'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR6j0679_X_000-mulu-1, span: [front, 0, 0]}
+- ref:
+    seq: 0
+    marker_id: KR6j0679_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
   label: No. 271-A 箋首楞嚴經序
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6j0679_X_1a-juan-start, span: [body, 0, 15209]}
+- ref:
+    seq: 2
+    marker_id: KR6j0679_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 15209
   label: '大佛頂如來密因修證了義諸菩
 
     薩萬行首楞嚴經卷第一之上'
   type: juan
   level: 1
-- ref: {seq: 2, marker_id: KR6j0679_X_1a-mulu-1, span: [body, 49, 49]}
+- ref:
+    seq: 2
+    marker_id: KR6j0679_X_1a-mulu-1
+    span:
+    - body
+    - 49
+    - 49
   label: 釋經題
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6j0679_X_1a-mulu-2, span: [body, 837, 837]}
+- ref:
+    seq: 2
+    marker_id: KR6j0679_X_1a-mulu-2
+    span:
+    - body
+    - 837
+    - 837
   label: 序分
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6j0679_X_1a-mulu-3, span: [body, 6301, 6301]}
+- ref:
+    seq: 2
+    marker_id: KR6j0679_X_1a-mulu-3
+    span:
+    - body
+    - 6301
+    - 6301
   label: 正宗分
   type: mulu
   level: 1
-- ref: {seq: 3, marker_id: KR6j0679_X_1b-juan-start, span: [body, 0, 14293]}
+- ref:
+    seq: 3
+    marker_id: KR6j0679_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 14293
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第一之下'
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6j0679_X_2a-juan-start, span: [body, 0, 14383]}
+- ref:
+    seq: 4
+    marker_id: KR6j0679_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 14383
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第二之上'
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6j0679_X_2b-juan-start, span: [body, 0, 17471]}
+- ref:
+    seq: 5
+    marker_id: KR6j0679_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 17471
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第二之下'
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6j0679_X_3a-juan-start, span: [body, 0, 12761]}
+- ref:
+    seq: 6
+    marker_id: KR6j0679_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 12761
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第三之上'
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6j0679_X_3b-juan-start, span: [body, 0, 9491]}
+- ref:
+    seq: 7
+    marker_id: KR6j0679_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 9491
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第三之下'
   type: juan
   level: 1
-- ref: {seq: 8, marker_id: KR6j0679_X_4a-juan-start, span: [body, 0, 15526]}
+- ref:
+    seq: 8
+    marker_id: KR6j0679_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 15526
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第四之上'
   type: juan
   level: 1
-- ref: {seq: 9, marker_id: KR6j0679_X_4b-juan-start, span: [body, 0, 13456]}
+- ref:
+    seq: 9
+    marker_id: KR6j0679_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 13456
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第四之下'
   type: juan
   level: 1
-- ref: {seq: 10, marker_id: KR6j0679_X_5a-juan-start, span: [body, 0, 9829]}
+- ref:
+    seq: 10
+    marker_id: KR6j0679_X_5a-juan-start
+    span:
+    - body
+    - 0
+    - 9829
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第五之上'
   type: juan
   level: 1
-- ref: {seq: 11, marker_id: KR6j0679_X_5b-juan-start, span: [body, 0, 9309]}
+- ref:
+    seq: 11
+    marker_id: KR6j0679_X_5b-juan-start
+    span:
+    - body
+    - 0
+    - 9309
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第五之下'
   type: juan
   level: 1
-- ref: {seq: 12, marker_id: KR6j0679_X_6a-juan-start, span: [body, 0, 7865]}
+- ref:
+    seq: 12
+    marker_id: KR6j0679_X_6a-juan-start
+    span:
+    - body
+    - 0
+    - 7865
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第六之上'
   type: juan
   level: 1
-- ref: {seq: 13, marker_id: KR6j0679_X_6b-juan-start, span: [body, 0, 9834]}
+- ref:
+    seq: 13
+    marker_id: KR6j0679_X_6b-juan-start
+    span:
+    - body
+    - 0
+    - 9834
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第六之下'
   type: juan
   level: 1
-- ref: {seq: 14, marker_id: KR6j0679_X_7a-juan-start, span: [body, 0, 7104]}
+- ref:
+    seq: 14
+    marker_id: KR6j0679_X_7a-juan-start
+    span:
+    - body
+    - 0
+    - 7104
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第七之上陳富刊'
   type: juan
   level: 1
-- ref: {seq: 15, marker_id: KR6j0679_X_7b-juan-start, span: [body, 0, 10273]}
+- ref:
+    seq: 15
+    marker_id: KR6j0679_X_7b-juan-start
+    span:
+    - body
+    - 0
+    - 10273
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第七之下'
   type: juan
   level: 1
-- ref: {seq: 16, marker_id: KR6j0679_X_8a-juan-start, span: [body, 0, 11943]}
+- ref:
+    seq: 16
+    marker_id: KR6j0679_X_8a-juan-start
+    span:
+    - body
+    - 0
+    - 11943
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第八之上'
   type: juan
   level: 1
-- ref: {seq: 16, marker_id: KR6j0679_X_8a-mulu-1, span: [body, 9252, 9252]}
+- ref:
+    seq: 16
+    marker_id: KR6j0679_X_8a-mulu-1
+    span:
+    - body
+    - 9252
+    - 9252
   label: 流通分
   type: mulu
   level: 1
-- ref: {seq: 17, marker_id: KR6j0679_X_8b-juan-start, span: [body, 0, 10857]}
+- ref:
+    seq: 17
+    marker_id: KR6j0679_X_8b-juan-start
+    span:
+    - body
+    - 0
+    - 10857
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第八之下'
   type: juan
   level: 1
-- ref: {seq: 18, marker_id: KR6j0679_X_9a-juan-start, span: [body, 0, 9458]}
+- ref:
+    seq: 18
+    marker_id: KR6j0679_X_9a-juan-start
+    span:
+    - body
+    - 0
+    - 9458
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第九之上'
   type: juan
   level: 1
-- ref: {seq: 19, marker_id: KR6j0679_X_9b-juan-start, span: [body, 0, 9422]}
+- ref:
+    seq: 19
+    marker_id: KR6j0679_X_9b-juan-start
+    span:
+    - body
+    - 0
+    - 9422
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第九之下'
   type: juan
   level: 1
-- ref: {seq: 20, marker_id: KR6j0679_X_10a-juan-start, span: [body, 0, 8189]}
+- ref:
+    seq: 20
+    marker_id: KR6j0679_X_10a-juan-start
+    span:
+    - body
+    - 0
+    - 8189
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第十之上'
   type: juan
   level: 1
-- ref: {seq: 21, marker_id: KR6j0679_X_10b-juan-start, span: [body, 0, 9154]}
+- ref:
+    seq: 21
+    marker_id: KR6j0679_X_10b-juan-start
+    span:
+    - body
+    - 0
+    - 9154
   label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
 
     卷第十之下'
   type: juan
   level: 1
-hash: sha256:c3cef479edb879daf6c1a7886576c025f591fc00e823d0d671da3862ab96d5d3
+hash: sha256:188cb5483a5115edbd765a3ca64575f6012d8f7d94a83d1bb014ae1e0e7b5036
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
